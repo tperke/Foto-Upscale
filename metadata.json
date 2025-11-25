@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Upscale",
+  "description": "High-fidelity AI photo upscaler and enhancer using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
